@@ -1,4 +1,4 @@
-# Week 1 – Machine Learning
+# Week 1 – ML Fundamentals + Data Preprocessing
 
 ## Overview
 This folder contains the assignments, practice tasks, and practical implementations completed during **Week 1 of the Machine Learning & AI Internship at Skill Nexis**.
